@@ -1,0 +1,1 @@
+public enum TipoSalon { PEQUENO, MEDIANO, GRANDE }
